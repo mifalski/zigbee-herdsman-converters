@@ -1,5 +1,32 @@
 # Changelog
 
+## [26.149.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.148.0...v26.149.0) (2026-12-30)
+
+
+### Features
+
+* **add:** 3RAS1098Z, 3RAK1099Z ([#14306](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14306)) ([188e213](https://github.com/Koenkk/zigbee-herdsman-converters/commit/188e213ffbbbaca2015e8d2ccc47cbfc409b6784))
+* **add:** CLZ-3371-C ([#14321](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14321)) ([9e56eb2](https://github.com/Koenkk/zigbee-herdsman-converters/commit/9e56eb26b6f96c3ea256adbca84a372e4697525e))
+* **add:** JGQW01-63-SlD ([#14316](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14316)) ([6adb258](https://github.com/Koenkk/zigbee-herdsman-converters/commit/6adb258c2000414f8172fe10f7ad0acb1cca0733))
+* EasyIoT ZB-IR01: expose `ac_sweep_vertical` and `ac_sweep_horizontal` controls ([#14325](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14325)) ([b9d18a0](https://github.com/Koenkk/zigbee-herdsman-converters/commit/b9d18a092237c17a44efbcff1658e306b6087ac3))
+* Tuya TS0601_din_2: expose `energy_today` ([#14335](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14335)) ([9f330bc](https://github.com/Koenkk/zigbee-herdsman-converters/commit/9f330bc82ed9f35baf67d68b2adcc40e0fc15ae2))
+
+
+### Bug Fixes
+
+* Aqara W600: report battery and voltage and allow manual reads of valve alarm and window state ([#14288](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14288)) ([bc917b4](https://github.com/Koenkk/zigbee-herdsman-converters/commit/bc917b4c875d33ac1b8135b3bec8b6a52469e1bc))
+* AwoX EBF_RGB_Zm: keep the light off when an off command is sent while it’s already off ([#14333](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14333)) ([109af43](https://github.com/Koenkk/zigbee-herdsman-converters/commit/109af435bd884ef0cb99c79729dd24ee071cf06b))
+* Climax SRAC-23B-ZBSR: restore warning sounds ([#14331](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14331)) ([7703611](https://github.com/Koenkk/zigbee-herdsman-converters/commit/770361155587a75fc517677830e403416b1dbec8))
+* **detect:** Detect `_TZE204_pj4eax8z` as Nous D2Z ([#14328](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14328)) ([da244df](https://github.com/Koenkk/zigbee-herdsman-converters/commit/da244df7fcb93b15b7d9e0f6969853ebca9edba7))
+* **detect:** Detect `_TZE2841000000_6hrnp30w` as Zemismart ZMP1 ([#14317](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14317)) ([39f4a89](https://github.com/Koenkk/zigbee-herdsman-converters/commit/39f4a895620e2e2fc7fba42b111bfe6b3da5501b))
+* Moes AM43-0.45/40-ES-EB: show a single tilt control in Home Assistant tilt mode ([#14313](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14313)) ([d80d491](https://github.com/Koenkk/zigbee-herdsman-converters/commit/d80d491ad24f24ac0e2d385bc9438e0d192153c4))
+* report null/undefined in assertString/assertArray ([#14289](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14289)) ([6b4fc06](https://github.com/Koenkk/zigbee-herdsman-converters/commit/6b4fc06a4d9516b180b0cf4dd1ee8129da33f507))
+* Shelly S4SW-002P16EU-SWITCH: support switch mode on firmware 2.2.2 ([#14324](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14324)) ([43f5f33](https://github.com/Koenkk/zigbee-herdsman-converters/commit/43f5f333167d64f85864820c681de211a3090f9b))
+* SONOFF SNZB-01P: report battery as the power source ([#14315](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14315)) ([221f24f](https://github.com/Koenkk/zigbee-herdsman-converters/commit/221f24f7ded52dd52bfb49485c5f1de4917e288c))
+* Tuya AR331 and AR331Pro: restore value reporting after rejoining the network ([#14320](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14320)) ([d8891af](https://github.com/Koenkk/zigbee-herdsman-converters/commit/d8891afda6952d48f314b64c4d221e09926a04fa))
+* Tuya AR331: report heat mode ([#14330](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14330)) ([c4fd0c8](https://github.com/Koenkk/zigbee-herdsman-converters/commit/c4fd0c857e5e83d61beae2a629061f9d0d7719ce))
+* Vimar 02973.B: report `running_state` correctly ([#14293](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14293)) ([9f8cbf9](https://github.com/Koenkk/zigbee-herdsman-converters/commit/9f8cbf9d44adb934071f09cda69c22bc4afdda0e))
+
 ## [26.148.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.147.0...v26.148.0) (2026-12-29)
 
 
